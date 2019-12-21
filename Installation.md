@@ -23,7 +23,6 @@ Then type this to update them.<br />
 Next steps</h2>
 <ul>
 <li><a href="https://alphabytez.blogspot.com/2019/10/what-linux-apps-come-installed-on-my.html">What linux apps come with my Chromebook Acer R 13?</a></li>
-<li><a href="https://alphabytez.blogspot.com/2019/09/understanding-linux-filesystem.html">Understanding the Linux Filesystem on your Chromebook</a></li>
 <li><a href="https://alphabytez.blogspot.com/2019/10/install-linux-software-on-chromebook.html">Install linux software on a Chromebook Acer R 13</a></li>
 <li><a href="https://alphabytez.blogspot.com/2019/09/turn-on-gpu-acceleration-on-chromebooks.html">Turn on GPU acceleration on Chromebooks</a></li>
 </ul>
