@@ -1,1 +1,1 @@
-Welcome to the chromebook-linux wiki!
+Getting started with Linux on an Acer Chromebook R 13
