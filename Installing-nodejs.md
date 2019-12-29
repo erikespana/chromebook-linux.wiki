@@ -1,4 +1,8 @@
-Download the file,
+Following the documentation didn't work.
+1. https://nodejs.org/en/
+2. Other Downloads (https://nodejs.org/en/download/)
+3. Installing Node.js via package manager (https://nodejs.org/en/download/package-manager/)
+4. Debian and Ubuntu based Linux distributions, Enterprise Linux/Fedora and Snap packages (https://github.com/nodesource/distributions/blob/master/README.md)
 
 ```
 erikespana@penguin:~$ sudo curl -sL https://deb.nodesource.com/setup_12.x | bash -
@@ -18,7 +22,7 @@ W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13:
 Error executing command, exiting
 ```
 
-Using Apt
+Using Apt with "nodejs" worked.
 
 ```
 erikespana@penguin:~$ sudo apt-get install nodejs
