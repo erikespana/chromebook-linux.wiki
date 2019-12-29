@@ -1,27 +1,3 @@
-Following the documentation didn't work.
-1. https://nodejs.org/en/
-2. Other Downloads (https://nodejs.org/en/download/)
-3. Installing Node.js via package manager (https://nodejs.org/en/download/package-manager/)
-4. Debian and Ubuntu based Linux distributions, Enterprise Linux/Fedora and Snap packages (https://github.com/nodesource/distributions/blob/master/README.md)
-
-```
-erikespana@penguin:~$ sudo curl -sL https://deb.nodesource.com/setup_12.x | bash -
-
-## Installing the NodeSource Node.js 12.x repo...
-
-
-## Populating apt-get cache...
-
-+ apt-get update
-Reading package lists... Done
-W: chmod 0700 of directory /var/lib/apt/lists/partial failed - SetupAPTPartialDirectory (1: Operation not permitted)
-E: Could not open lock file /var/lib/apt/lists/lock - open (13: Permission denied)
-E: Unable to lock directory /var/lib/apt/lists/
-W: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)
-W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)
-Error executing command, exiting
-```
-
 Using Apt with "nodejs" worked.
 
 ```
@@ -53,4 +29,28 @@ Processing triggers for libc-bin (2.24-11+deb9u4) ...
 Processing triggers for man-db (2.7.6.1-2) ...
 Setting up nodejs (4.8.2~dfsg-1) ...
 update-alternatives: using /usr/bin/nodejs to provide /usr/bin/js (js) in auto mode
+```
+
+Following the documentation didn't work.
+1. https://nodejs.org/en/
+2. Other Downloads (https://nodejs.org/en/download/)
+3. Installing Node.js via package manager (https://nodejs.org/en/download/package-manager/)
+4. Debian and Ubuntu based Linux distributions, Enterprise Linux/Fedora and Snap packages (https://github.com/nodesource/distributions/blob/master/README.md)
+
+```
+erikespana@penguin:~$ sudo curl -sL https://deb.nodesource.com/setup_12.x | bash -
+
+## Installing the NodeSource Node.js 12.x repo...
+
+
+## Populating apt-get cache...
+
++ apt-get update
+Reading package lists... Done
+W: chmod 0700 of directory /var/lib/apt/lists/partial failed - SetupAPTPartialDirectory (1: Operation not permitted)
+E: Could not open lock file /var/lib/apt/lists/lock - open (13: Permission denied)
+E: Unable to lock directory /var/lib/apt/lists/
+W: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)
+Error executing command, exiting
 ```
