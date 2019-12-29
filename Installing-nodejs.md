@@ -1,3 +1,5 @@
+Download the file,
+
 ```
 erikespana@penguin:~$ sudo curl -sL https://deb.nodesource.com/setup_12.x | bash -
 
@@ -14,7 +16,11 @@ E: Unable to lock directory /var/lib/apt/lists/
 W: Problem unlinking the file /var/cache/apt/pkgcache.bin - RemoveCaches (13: Permission denied)
 W: Problem unlinking the file /var/cache/apt/srcpkgcache.bin - RemoveCaches (13: Permission denied)
 Error executing command, exiting
+```
 
+Using Apt
+
+```
 erikespana@penguin:~$ sudo apt-get install nodejs
 Reading package lists... Done
 Building dependency tree       
