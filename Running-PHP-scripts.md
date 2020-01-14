@@ -1,4 +1,4 @@
-If you haven't installed PHP, follow these instructions.
+If you haven't installed Apache and PHP, read that first.
 
 ## Download PHP script
 
